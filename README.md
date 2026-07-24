@@ -20,7 +20,7 @@ An independent developer-focused market data explorer built with the official Pr
 
 ## Screenshots
 
-(放4~5张截图)
+
 
 ## Tech Stack
 
