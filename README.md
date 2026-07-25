@@ -1,6 +1,8 @@
 # Predict.fun Developer Studio
 
-An independent developer-focused market data explorer built with the official Predict.fun Testnet API.
+This project demonstrates integration with the official Predict.fun Testnet REST API.
+
+It is intended as a developer showcase and is not affiliated with Predict.fun.
 
 ⚠️ Not affiliated with Predict.fun.
 
