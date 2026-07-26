@@ -2,6 +2,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { Layout } from "./components/Layout";
 import { Dashboard } from "./pages/Dashboard";
+import { MarketDetail } from "./pages/MarketDetail";
 import { MarketExplorer } from "./pages/MarketExplorer";
 
 const queryClient = new QueryClient({
@@ -21,6 +22,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Dashboard />} />
             <Route path="/markets" element={<MarketExplorer />} />
+            <Route path="/markets/:marketId" element={<MarketDetail />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </Layout>
