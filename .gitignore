@@ -22,3 +22,7 @@ Thumbs.db
 
 # Screenshots working files (keep final assets, ignore scratch)
 *.tmp
+
+# Local-only notes (not part of the public history)
+COMMIT_GUIDE.md
+README.full.md
